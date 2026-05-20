@@ -1,0 +1,15 @@
+# ROS build artifacts
+build/
+devel/
+logs/
+
+# IDE
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Catkin
+.catkin_tools/
